@@ -1,0 +1,9 @@
+npm init playwright@latest
+
+playwright.config.ts
+package.json
+package-lock.json
+tests/
+  example.spec.ts
+tests-examples/
+  demo-todo-app.spec.ts
